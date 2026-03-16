@@ -229,7 +229,7 @@ export default function App() {
                 <Text style={styles.appNameO}>O</Text>
                 <Text style={styles.appNameSee}> SEE</Text>
               </View>
-              <Text style={styles.headerSchool}>Osmena Colleges</Text>
+              <Text style={styles.headerSchool}>Campus Navigator</Text>
             </View>
           </View>
 
@@ -267,7 +267,7 @@ export default function App() {
               <TextInput
                 style={styles.inputField}
                 placeholder="Enter your username"
-                placeholderTextColor={C.gray}
+                placeholderTextColor={C.grayMid}
                 value={username}
                 onChangeText={t => { setUsername(t); setError(''); }}
                 autoCapitalize="none"
@@ -286,7 +286,7 @@ export default function App() {
               <TextInput
                 style={styles.inputField}
                 placeholder="Enter your password"
-                placeholderTextColor={C.gray}
+                placeholderTextColor={C.grayMid}
                 value={password}
                 onChangeText={t => { setPassword(t); setError(''); }}
                 secureTextEntry={!showPassword}
@@ -347,7 +347,7 @@ export default function App() {
 
         {/* Security note */}
         <View style={styles.securityNote}>
-          <IconShield size={12} color={C.grayMid} />
+          <IconShield size={12} color={C.charcoal} />
           <Text style={styles.securityText}>
             Restricted to authorized administrators only.
           </Text>
@@ -359,7 +359,7 @@ export default function App() {
       <View style={styles.footer}>
         <View style={styles.footerDivider} />
         <View style={styles.footerRow}>
-          <Text style={styles.footerText}>O See · Osmena Colleges · Masbate City</Text>
+          <Text style={styles.footerText}>O See · Campus Navigator</Text>
           <View style={styles.footerDot} />
           <Text style={styles.footerVersion}>v1.0.0</Text>
         </View>
@@ -476,7 +476,7 @@ const styles = StyleSheet.create({
   },
   welcomeTitle: {
     fontFamily: 'CormorantGaramond_700Bold',
-    fontSize: 28,
+    fontSize: 36,
     color: C.maroon,
     letterSpacing: 0.3,
     lineHeight: 32,
@@ -484,8 +484,8 @@ const styles = StyleSheet.create({
   },
   welcomeSub: {
     fontFamily: 'Montserrat_400Regular',
-    fontSize: 12,
-    color: C.grayMid,
+    fontSize: 14,
+    color: C.charcoal,
     letterSpacing: 0.2,
     marginBottom: 20,
   },
@@ -517,7 +517,7 @@ const styles = StyleSheet.create({
   // ── Inputs ────────────────────────────────────────────────────────────────
   fieldLabel: {
     fontFamily: 'Montserrat_600SemiBold',
-    fontSize: 11,
+    fontSize: 14,
     color: C.charcoal,
     letterSpacing: 0.4,
     marginBottom: 8,
@@ -600,8 +600,8 @@ const styles = StyleSheet.create({
   },
   hintText: {
     fontFamily: 'Montserrat_400Regular',
-    fontSize: 10.5,
-    color: C.gray,
+    fontSize: 12,
+    color: C.charcoal,
     textAlign: 'center',
     marginTop: 10,
     letterSpacing: 0.3,
@@ -617,7 +617,7 @@ const styles = StyleSheet.create({
   securityText: {
     fontFamily: 'Montserrat_400Regular',
     fontSize: 10.5,
-    color: C.gray,
+    color: C.charcoal,
     letterSpacing: 0.3,
     flex: 1,
   },
